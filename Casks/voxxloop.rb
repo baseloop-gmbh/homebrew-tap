@@ -1,5 +1,3 @@
-# Template for the cask in the Homebrew tap; scripts/release.sh fills in version and
-# checksum. Install: brew install baseloop-gmbh/tap/voxxloop
 cask "voxxloop" do
   version "0.9.0"
   sha256 "e125f7c3fd5afba7919aedb302e3adb02d264fa12c4c23e352ae8b7548a98755"
