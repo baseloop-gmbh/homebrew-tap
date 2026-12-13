@@ -1,6 +1,6 @@
 cask "voxxloop" do
-  version "0.9.0"
-  sha256 "e125f7c3fd5afba7919aedb302e3adb02d264fa12c4c23e352ae8b7548a98755"
+  version "0.9.1"
+  sha256 "d5ba7f7f0a9874bdfde7aa09384c804b33648574fa54dc7cf9e62b69b1ec2897"
 
   url "https://github.com/baseloop-gmbh/voxxloop/releases/download/v#{version}/voxxloop-#{version}.dmg"
   name "voxxloop"
